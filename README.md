@@ -1,4 +1,6 @@
-<h1 align="center">Aranéite</h1>
+<p align="center">
+  <img src="./logo.png" />
+</p>
 
 <p align="center">
 Crafting robust and tailored web solutions for small businesses and organizations.
@@ -85,3 +87,8 @@ Our goal is to make **quality web solutions accessible**, without sacrificing te
 If you want to build something solid and tailored:
 
 → Reach out and let's discuss your project
+
+
+[✉️ celian@araneite.com](mailto:celian@araneite.com) •
+[📷 Instagram](https://instagram.com/araneite) •
+[💼 Linkedin](https://www.linkedin.com/company/araneite/)
